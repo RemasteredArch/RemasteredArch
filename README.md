@@ -1,9 +1,8 @@
 # Hey there 👋
 
 - I'm RemasteredArch, or just Arch for short
-  - He / they
-- I can be best reached through my email at
-  `remasteredarch` *(at)* `gmail.com`
+- I can be best reached through my email
+  attached to my GitHub account.
 - Looking for work
   - Internship or junior role in
     **software engineering** / networking / system administration / DevOps
@@ -22,7 +21,7 @@ all that good stuff.
 
 ## Interested in What I'm Working On?
 
-Also checkout my work at
+Also check out my work at
 [ArchitecturalDog Software](https://github.com/ArchitecturalDogSoftware),
 where a friend and I collaborate on projects.
 
